@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Vinicius Lacerda - DevOps Engineer from Recife, Pernambuco, Brazil">
+  <defs>
+    <!-- Outer rounded frame clip -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="280" rx="16" ry="16"/>
+    </clipPath>
+
+    <!-- Flag left section clip (diagonal cut) -->
+    <clipPath id="flagClip">
+      <polygon points="0,0 440,0 390,280 0,280"/>
+    </clipPath>
+
+    <!-- Upper blue field clip so rainbow rests cleanly on the blue/white horizon -->
+    <clipPath id="blueFieldClip">
+      <rect x="0" y="0" width="460" height="186"/>
+    </clipPath>
+
+    <!-- Subtle sky gradient for Pernambuco blue -->
+    <linearGradient id="peBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0057B8"/>
+      <stop offset="100%" stop-color="#004494"/>
+    </linearGradient>
+
+    <!-- Subtle white field gradient -->
+    <linearGradient id="peWhite" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+
+    <!-- Right tech panel dark gradient -->
+    <linearGradient id="techBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B1320"/>
+    </linearGradient>
+
+    <!-- Accent diagonal stripe gradient (PE colors subtle glow) -->
+    <linearGradient id="peAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DA291C"/>
+      <stop offset="48%" stop-color="#FFCD00"/>
+      <stop offset="100%" stop-color="#009739"/>
+    </linearGradient>
+
+    <!-- Subtle tech grid pattern -->
+    <pattern id="techGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+
+    <!-- Subtle glow behind title -->
+    <radialGradient id="titleGlow" cx="72%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#009739" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#0057B8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Right side dark tech background -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#techBg)"/>
+    <rect x="380" y="0" width="820" height="280" fill="url(#techGrid)"/>
+    <rect x="380" y="0" width="820" height="280" fill="url(#titleGlow)"/>
+
+    <!-- Decorative subtle network/infra nodes on far right -->
+    <g opacity="0.18" stroke="#38BDF8" stroke-width="1.2" fill="none">
+      <line x1="1030" y1="45" x2="1115" y2="80"/>
+      <line x1="1115" y1="80" x2="1155" y2="35"/>
+      <line x1="1115" y1="80" x2="1085" y2="160"/>
+      <line x1="1085" y1="160" x2="1165" y2="215"/>
+      <line x1="1030" y1="45" x2="1085" y2="160"/>
+      <circle cx="1030" cy="45" r="4" fill="#38BDF8"/>
+      <circle cx="1115" cy="80" r="5" fill="#22C55E"/>
+      <circle cx="1155" cy="35" r="3.5" fill="#FFCD00"/>
+      <circle cx="1085" cy="160" r="4.5" fill="#38BDF8"/>
+      <circle cx="1165" cy="215" r="3.5" fill="#22C55E"/>
+    </g>
+
+    <!-- Left side: Authentic Flag of Pernambuco -->
+    <g clip-path="url(#flagClip)">
+      <!-- Upper blue field -->
+      <rect x="0" y="0" width="460" height="186" fill="url(#peBlue)"/>
+      <!-- Lower white field -->
+      <rect x="0" y="186" width="460" height="94" fill="url(#peWhite)"/>
+
+      <!-- Rainbow clipped to blue field -->
+      <g clip-path="url(#blueFieldClip)" fill="none">
+        <!-- Red outer arc -->
+        <path d="M 99 186 A 106 106 0 0 1 311 186" stroke="#DA291C" stroke-width="14"/>
+        <!-- Yellow middle arc -->
+        <path d="M 113 186 A 92 92 0 0 1 297 186" stroke="#FFCD00" stroke-width="14"/>
+        <!-- Green inner arc -->
+        <path d="M 127 186 A 78 78 0 0 1 283 186" stroke="#009739" stroke-width="14"/>
+      </g>
+
+      <!-- White 5-pointed star above rainbow -->
+      <polygon points="205.00,17.00 210.00,31.12 224.97,31.51 213.08,40.63 217.34,54.99 205.00,46.50 192.66,54.99 196.92,40.63 185.03,31.51 200.00,31.12" fill="#FFFFFF"/>
+
+      <!-- Golden sun inside rainbow -->
+      <polygon points="205.00,121.00 207.83,135.78 213.61,129.21 213.06,137.94 225.51,129.49 217.06,141.94 225.79,141.39 219.22,147.17 234.00,150.00 219.22,152.83 225.79,158.61 217.06,158.06 225.51,170.51 213.06,162.06 213.61,170.79 207.83,164.22 205.00,179.00 202.17,164.22 196.39,170.79 196.94,162.06 184.49,170.51 192.94,158.06 184.21,158.61 190.78,152.83 176.00,150.00 190.78,147.17 184.21,141.39 192.94,141.94 184.49,129.49 196.94,137.94 196.39,129.21 202.17,135.78" fill="#FFCD00"/>
+      <circle cx="205" cy="150" r="14.5" fill="#FFCD00"/>
+
+      <!-- Red Latin cross on white field -->
+      <rect x="198" y="200" width="14" height="66" rx="1" fill="#DA291C"/>
+      <rect x="181" y="216" width="48" height="14" rx="1" fill="#DA291C"/>
+
+      <!-- Subtle fabric sheen over flag -->
+      <linearGradient id="fabricSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+        <stop offset="45%" stop-color="#000000" stop-opacity="0.03"/>
+        <stop offset="85%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+        <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+      </linearGradient>
+      <rect x="0" y="0" width="440" height="280" fill="url(#fabricSheen)"/>
+    </g>
+
+    <!-- Diagonal tricolor Pernambuco accent divider -->
+    <polygon points="438,0 446,0 396,280 388,280" fill="url(#peAccent)"/>
+
+    <!-- Right panel content -->
+    <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+      <!-- Location pill -->
+      <rect x="480" y="38" width="256" height="28" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="497" cy="52" r="4.5" fill="#22C55E"/>
+      <text x="510" y="56.5" fill="#CBD5E1" font-size="12" font-weight="600" letter-spacing="1.1">RECIFE, PERNAMBUCO • BRAZIL</text>
+
+      <!-- Name -->
+      <text x="480" y="124" fill="#F8FAFC" font-size="48" font-weight="800" letter-spacing="-0.5">Vinícius Lacerda</text>
+
+      <!-- Subtitle -->
+      <text x="480" y="160" fill="#38BDF8" font-size="20" font-weight="600" letter-spacing="0.3">DevOps • Cloud Infrastructure • IaC • Observability</text>
+
+      <!-- Terminal stack bar -->
+      <rect x="480" y="182" width="600" height="38" rx="8" fill="#090D16" stroke="#1E293B" stroke-width="1"/>
+      <text x="498" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#94A3B8">
+        <tspan fill="#22C55E" font-weight="700">$</tspan>
+        <tspan fill="#E2E8F0"> docker  •  terraform  •  ansible  •  k8s  •  ci/cd  •  linux</tspan>
+      </text>
+
+      <!-- Bottom metadata -->
+      <text x="480" y="248" fill="#64748B" font-size="13.5" font-weight="500">Systems Analysis &amp; Development (4/5)  |  FAP 2026 DevOps — Porto Digital</text>
+    </g>
+  </g>
+
+  <!-- Subtle outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="15.5" ry="15.5" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>
